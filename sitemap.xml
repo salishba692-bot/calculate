@@ -28,7 +28,7 @@
   <url>
     <loc>https://bucolic-lamington-e7d903.netlify.app/percentage-calculator</loc>
     <lastmod>2026-10-24</lastmod>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://bucolic-lamington-e7d903.netlify.app/about</loc>
@@ -73,7 +73,7 @@
   <url>
     <loc>https://bucolic-lamington-e7d903.netlify.app/disclaimer</loc>
     <lastmod>2026-10-24</lastmod>
-    <priority>0.3</priority>
+    <priority>0.2</priority>
   </url>
   <url>
     <loc>https://bucolic-lamington-e7d903.netlify.app/how-to-read-electricity-bill-pakistan</loc>
@@ -81,8 +81,48 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://bucolic-lamington-e7d903.netlify.app/disclaimer</loc>
+    <loc>https://bucolic-lamington-e7d903.netlify.app/how-to-reduce-electricity-bill-pakistan</loc>
     <lastmod>2026-10-24</lastmod>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://bucolic-lamington-e7d903.netlify.app/inflation-calculator</loc>
+    <lastmod>2026-10-24</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://bucolic-lamington-e7d903.netlify.app/inflation-and-your-savings-pakistan</loc>
+    <lastmod>2026-10-24</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://bucolic-lamington-e7d903.netlify.app/loan-emi-guide-pakistan</loc>
+    <lastmod>2026-10-24</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://bucolic-lamington-e7d903.netlify.app/loan-or-save-up-first-pakistan</loc>
+    <lastmod>2026-10-24</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://bucolic-lamington-e7d903.netlify.app/percentage-formulas-with-examples</loc>
+    <lastmod>2026-10-24</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://bucolic-lamington-e7d903.netlify.app/profit-margin-calculator</loc>
+    <lastmod>2026-10-24</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://bucolic-lamington-e7d903.netlify.app/profit-margin-vs-markup-guide-pakistan</loc>
+    <lastmod>2026-10-24</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://bucolic-lamington-e7d903.netlify.app/salary-increment-calculator</loc>
+    <lastmod>2026-10-24</lastmod>
+    <priority>0.4</priority>
   </url>
 </urlset>
